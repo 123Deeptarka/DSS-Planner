@@ -1,0 +1,6 @@
+streamlit==1.27.2
+Pillow==9.4.0
+numpy==1.24.4
+pandas==2.3.3
+networkx==3.1
+openai==2.21.0
